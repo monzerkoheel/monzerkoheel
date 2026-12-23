@@ -1,16 +1,19 @@
-## Hi there 👋
+# Monzer Koheel
 
-<!--
-**monzerkoheel/monzerkoheel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior .NET Backend Developer based in Cairo, Egypt.
 
-Here are some ideas to get you started:
+I build REST APIs with ASP.NET Core, EF Core and relational databases, with a focus on authentication, business workflows and background processing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+- [MK Galácticos Backend](https://github.com/monzerkoheel/MK-Galacticos-Backend) - Football jersey e-commerce API using ASP.NET Core, SQL Server, Identity and Hangfire.
+- [SmartKidsGuard Backend](https://github.com/monzerkoheel/SmartKidsGuard-Backend) - Graduation project backend for child safety and location monitoring using PostgreSQL and SignalR.
+- [MK Galácticos Frontend](https://github.com/monzerkoheel/mk-galacticos) - Storefront and admin dashboard built with HTML, CSS and JavaScript.
+
+## Technologies
+
+C# · .NET · ASP.NET Core · EF Core · SQL Server · PostgreSQL · REST APIs · Git
+
+## Contact
+
+[Email](mailto:Monzer.Koheel.Official@gmail.com)
